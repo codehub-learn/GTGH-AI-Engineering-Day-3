@@ -1,0 +1,17 @@
+# Define the schema for the metadata
+# [[schema]] indicates the start of a new metadata field definition
+
+[[schema]]
+name = "year"
+description = "The year the event or publication described in the document took place."
+type = "integer"
+
+[[schema]]
+name = "country"
+description = "The country or entity responsible for the event."
+type = "string"
+
+[[schema]]
+name = "topic"
+description = "The main theme of the document, such as 'moon_landing' or 'mars_exploration'."
+type = "string"
